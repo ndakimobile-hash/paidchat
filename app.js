@@ -93,7 +93,7 @@ const screens = {
   faq: ['Maswali ya kawaida', '<details><summary>Ninachat na nani?</summary><p>Unafanya mafunzo ya kiswahili na mzungu.</p></details><details><summary>Naweza kutoa pesa?</summary></details>'],
   channel: ['Jiunge Channel', '<div class="contact-card channel-card"><strong>◉ WhatsApp Channel</strong><p>Jiunge na channel utapata taarifa zaidi za mfumo.</p><a class="gold-action" href="https://whatsapp.com/channel/0029Vb9luCJJZg47Bhvlbw2O" target="_blank" rel="noopener noreferrer">Jiunge Channel</a></div>'],
   sms: ['Tuma SMS', '<div class="contact-card"><strong>✉ PaidChat · 0762788833</strong><p>Wasiliana na msaidizi wa mfumo kwa kubonyeza👇.</p><a class="action gold-action" href="sms:+255762788833">Tuma Ujumbe</a></div>'],
-  help: ['Huduma kwa Wateja', '<div class="actions"><a class="action wa" href="https://wa.me/255766716447">WhatsApp</a><a class="action sms" href="sms:+255762788833">SMS · 0762788833</a></div>']
+  help: ['Huduma kwa Wateja', '<div class="actions"><a class="action wa" href="https://wa.me/255765075781">WhatsApp</a><a class="action sms" href="sms:+255762788833">SMS · 0762788833</a></div>']
 };
 
 function appendMessage(message, mine = false) {
